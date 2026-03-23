@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Landing page for music producer/record label 'xkalvr music' owned by Victor Mendivil. Features a flower logo with a yellow circle, smiley face, and colorful petals.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cartoon flower logo with a large bright yellow circle center featuring a cheerful smiley face, surrounded by colorful rounded petals in red, orange, green, blue, and purple, clean vector-style illustration on a transparent background (xkalvr-logo.dim_300x300.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-landing-site-for-xkalvr-music-a-music-production-company-and-record-label-owned-by-victor-mendivil-the-page-must-include-a-hero-section-with-the-xkalvr-music-logo-the-label-name-xkalvr-music-as-the-primary-heading-and-a-tagline-crediting-victor-mendivil-as-owner-founder-an-about-section-with-a-short-description-of-the-label-a-services-or-what-we-do-section-highlighting-production-mixing-and-music-releases-and-a-footer-with-the-label-name-and-owner-credit",
+      "title": "Create a single-page landing site for 'xkalvr music', a music production company and record label owned by Victor Mendivil. The page must include: a hero section with the xkalvr music logo, the label name 'xkalvr music' as the primary heading, and a tagline crediting Victor Mendivil as owner/founder; an 'About' section with a short description of the label; a 'Services' or 'What We Do' section highlighting production, mixing, and music releases; and a footer with the label name and owner credit.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-bold-music-industry-visual-theme-across-the-entire-page-dark-background-near-black-vibrant-neon-accent-colors-drawn-from-the-logo-petal-palette-red-orange-green-blue-purple-gold-yellow-highlights-for-headings-modern-sans-serif-typography-smooth-scroll-and-subtle-glow-or-gradient-effects-on-section-dividers-the-style-should-feel-energetic-and-professional-consistent-with-an-independent-music-label",
+      "title": "Apply a bold, music-industry visual theme across the entire page: dark background (near-black), vibrant neon accent colors drawn from the logo petal palette (red, orange, green, blue, purple), gold/yellow highlights for headings, modern sans-serif typography, smooth scroll, and subtle glow or gradient effects on section dividers. The style should feel energetic and professional, consistent with an independent music label.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-xkalvr-music-flower-logo-image-xkalvr-logo-dim-300x300-png-in-the-hero-section-and-optionally-in-the-navigation-bar-as-a-smaller-version-load-it-as-a-static-asset-from-frontend-public-assets-generated",
+      "title": "Render the generated xkalvr music flower logo image (xkalvr-logo.dim_300x300.png) in the hero section and optionally in the navigation bar as a smaller version. Load it as a static asset from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page for xkalvr music productora/discografia owned by Victor Mendivil",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Logo: flower with yellow circle center, smiley face, and colorful petals",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "xkalvr music",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

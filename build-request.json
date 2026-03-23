@@ -1,0 +1,78 @@
+{
+  "kind": "build_request",
+  "title": "xkalvr music — Producer & Record Label Landing Page",
+  "projectName": "xkalvr music",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page landing site for 'xkalvr music', a music production company and record label owned by Victor Mendivil. The page must include: a hero section with the xkalvr music logo, the label name 'xkalvr music' as the primary heading, and a tagline crediting Victor Mendivil as owner/founder; an 'About' section with a short description of the label; a 'Services' or 'What We Do' section highlighting production, mixing, and music releases; and a footer with the label name and owner credit.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "crea una pagina dedicada a mi productora o discografia llamada xkalvr music y el dueno es victor mendivil"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section prominently displays 'xkalvr music' name and the generated flower logo",
+        "Victor Mendivil is credited as owner/founder",
+        "Page includes About and Services sections",
+        "Footer shows label name and owner"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Apply a bold, music-industry visual theme across the entire page: dark background (near-black), vibrant neon accent colors drawn from the logo petal palette (red, orange, green, blue, purple), gold/yellow highlights for headings, modern sans-serif typography, smooth scroll, and subtle glow or gradient effects on section dividers. The style should feel energetic and professional, consistent with an independent music label.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dark background is used throughout the page",
+        "Accent colors match the colorful petal palette of the logo",
+        "Typography is bold and modern",
+        "Visual style is consistent from hero to footer"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Render the generated xkalvr music flower logo image (xkalvr-logo.dim_300x300.png) in the hero section and optionally in the navigation bar as a smaller version. Load it as a static asset from frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "de logo una flor de circulo amarillo y cara sonriente y petalos de colores"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Logo image is displayed prominently in the hero section",
+        "Image loads from frontend/public/assets/generated/xkalvr-logo.dim_300x300.png",
+        "Image is visible on both desktop and mobile layouts"
+      ]
+    }
+  ],
+  "constraints": [
+    "No backend logic is needed; this is a fully static frontend landing page",
+    "Do not use blue & purple as the primary theme colors (they may appear as petal accent colors only)"
+  ],
+  "nonGoals": [
+    "User authentication or login",
+    "Music streaming or audio playback",
+    "E-commerce or merchandise store",
+    "Blog or CMS functionality",
+    "Contact form with email delivery"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cartoon flower logo with a large bright yellow circle center featuring a cheerful smiley face, surrounded by colorful rounded petals in red, orange, green, blue, and purple, clean vector-style illustration on a transparent background (xkalvr-logo.dim_300x300.png)"
+    ],
+    "edits": []
+  }
+}

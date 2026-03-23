@@ -1,0 +1,82 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "xkalvr music — Producer & Record Label Landing Page",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a single-page landing site with hero section featuring xkalvr music logo and branding, About section, Services section, and footer crediting Victor Mendivil as owner/founder",
+      "acceptanceCriteria": [
+        "Hero section prominently displays 'xkalvr music' name and the generated flower logo",
+        "Victor Mendivil is credited as owner/founder",
+        "Page includes About and Services sections",
+        "Footer shows label name and owner"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace default App content with single-page landing layout structure including hero section (with xkalvr music heading, Victor Mendivil founder tagline, and logo placeholder), About section (label description), Services section (production, mixing, releases), and footer (label name and owner credit). Use semantic HTML5 sections and ensure all sections are wired together in a single scrollable page."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component displaying 'xkalvr music' as primary heading, tagline crediting Victor Mendivil as owner/founder, and rendering the generated logo image from frontend/public/assets/generated/xkalvr-logo.dim_300x300.png. Use an <img> tag with appropriate alt text and ensure the logo is prominently visible."
+        },
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create About section component with a short description of xkalvr music as a music production company and record label, highlighting the label's mission and identity. Use semantic heading and paragraph elements."
+        },
+        {
+          "path": "frontend/src/components/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create Services section component highlighting the label's core offerings: music production, mixing, and music releases. Present each service clearly with appropriate headings or list items."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create footer component displaying the label name 'xkalvr music' and owner credit for Victor Mendivil. Use semantic <footer> element and ensure text is legible against the dark background."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply bold music-industry visual theme with dark near-black background, vibrant neon accent colors from logo petal palette (red, orange, green, blue, purple), gold/yellow highlights for headings, modern sans-serif typography, smooth scroll, and subtle glow or gradient effects on section dividers",
+      "acceptanceCriteria": [
+        "Dark background is used throughout the page",
+        "Accent colors match the colorful petal palette of the logo",
+        "Typography is bold and modern",
+        "Visual style is consistent from hero to footer"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Set global styles: near-black background color (e.g., #0a0a0a or #121212), smooth scroll behavior (scroll-behavior: smooth), and base typographic rules using a modern sans-serif font stack. Define CSS custom properties for vibrant neon accent colors matching the logo petal palette (red, orange, green, blue, purple) and gold/yellow highlights for headings. Apply subtle glow or gradient effects for section dividers or transitions."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors for dark near-black background, vibrant neon accents (red, orange, green, blue, purple petal colors), and gold/yellow highlight for headings. Configure modern sans-serif font family and ensure the theme supports the bold, energetic music-industry aesthetic."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Render the generated xkalvr music flower logo image (xkalvr-logo.dim_300x300.png) in the hero section and optionally in the navigation bar, loading it as a static asset from frontend/public/assets/generated",
+      "acceptanceCriteria": [
+        "Logo image is displayed prominently in the hero section",
+        "Image loads from frontend/public/assets/generated/xkalvr-logo.dim_300x300.png",
+        "Image is visible on both desktop and mobile layouts"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire the generated xkalvr music flower logo image (frontend/public/assets/generated/xkalvr-logo.dim_300x300.png) into the hero section using an <img> element with src='/assets/generated/xkalvr-logo.dim_300x300.png'. Ensure the logo is prominently displayed and responsive on both desktop and mobile layouts. Add appropriate alt text describing the colorful flower logo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "frontend/src/index.css": "Global styles with dark music-industry theme, OKLCH color tokens for gold/petal accent colors, Google Fonts import (Bebas Neue + Space Grotesk), custom utility classes for glow effects, gradient dividers, logo glow, float/pulse animations, and service card color borders.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Bebas Neue display font, Space Grotesk body font, custom gold and petal color tokens (red, orange, green, teal, purple), and glow box-shadow utilities.",
+  "frontend/src/App.tsx": "Root app component that composes the full single-page landing layout: Navbar, HeroSection, AboutSection, ServicesSection, and Footer.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with xkalvr music logo and brand name, smooth scroll links, scroll-aware background blur, and a responsive mobile hamburger menu.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with animated flower logo, large Bebas Neue display heading, founder tagline crediting Victor Mendivil, CTA buttons, decorative background rings/orbs, and a rainbow gradient divider.",
+  "frontend/src/components/AboutSection.tsx": "About section with two-column layout featuring descriptive copy about xkalvr music and Victor Mendivil, a stats grid, and the logo displayed with a glow effect.",
+  "frontend/src/components/ServicesSection.tsx": "Services section displaying six service cards (production, mixing, releases, composition, recording, artist development) with petal-colored top borders, plus a CTA contact banner.",
+  "frontend/src/components/Footer.tsx": "Footer with brand column (logo + Victor Mendivil credit), navigation links, social media icons, copyright line with dynamic year, and caffeine.ai attribution with UTM tracking."
+}

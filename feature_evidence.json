@@ -1,0 +1,64 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-landing-site-for-xkalvr-music-a-music-production-company-and-record-label-owned-by-victor-mendivil-the-page-must-include-a-hero-section-with-the-xkalvr-music-logo-the-label-name-xkalvr-music-as-the-primary-heading-and-a-tagline-crediting-victor-mendivil-as-owner-founder-an-about-section-with-a-short-description-of-the-label-a-services-or-what-we-do-section-highlighting-production-mixing-and-music-releases-and-a-footer-with-the-label-name-and-owner-credit",
+      "featureTitle": "Create a single-page landing site for 'xkalvr music', a music production company and record label owned by Victor Mendivil. The page must include: a hero section with the xkalvr music logo, the label name 'xkalvr music' as the primary heading, and a tagline crediting Victor Mendivil as owner/founder; an 'About' section with a short description of the label; a 'Services' or 'What We Do' section highlighting production, mixing, and music releases; and a footer with the label name and owner credit.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutSection.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/ServicesSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-bold-music-industry-visual-theme-across-the-entire-page-dark-background-near-black-vibrant-neon-accent-colors-drawn-from-the-logo-petal-palette-red-orange-green-blue-purple-gold-yellow-highlights-for-headings-modern-sans-serif-typography-smooth-scroll-and-subtle-glow-or-gradient-effects-on-section-dividers-the-style-should-feel-energetic-and-professional-consistent-with-an-independent-music-label",
+      "featureTitle": "Apply a bold, music-industry visual theme across the entire page: dark background (near-black), vibrant neon accent colors drawn from the logo petal palette (red, orange, green, blue, purple), gold/yellow highlights for headings, modern sans-serif typography, smooth scroll, and subtle glow or gradient effects on section dividers. The style should feel energetic and professional, consistent with an independent music label.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-the-generated-xkalvr-music-flower-logo-image-xkalvr-logo-dim-300x300-png-in-the-hero-section-and-optionally-in-the-navigation-bar-as-a-smaller-version-load-it-as-a-static-asset-from-frontend-public-assets-generated",
+      "featureTitle": "Render the generated xkalvr music flower logo image (xkalvr-logo.dim_300x300.png) in the hero section and optionally in the navigation bar as a smaller version. Load it as a static asset from frontend/public/assets/generated.",
+      "files": [
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

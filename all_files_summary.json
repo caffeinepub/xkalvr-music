@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report mapping three implemented features (landing page structure, visual theme, logo rendering) to their associated source files, components, and test IDs.",
+  "frontend-file-summaries.txt": "JSON document containing one-line summaries of each frontend source file, describing their roles in the xkalvr music landing page.",
+  "frontend/index.css": "Base Tailwind CSS file defining OKLCH CSS custom properties for light and dark theme color tokens used throughout the app.",
+  "frontend/index.html": "HTML entry point for the React app, setting the page title to 'xkalvr music' and mounting the root div with the main TSX module.",
+  "frontend/src/App.tsx": "Root React component that assembles the full single-page layout by composing Navbar, HeroSection, AboutSection, ServicesSection, and Footer.",
+  "frontend/src/components/AboutSection.tsx": "About section with a two-column layout featuring descriptive copy about xkalvr music and Victor Mendivil, a stats grid with icons, and the logo displayed with a glow effect.",
+  "frontend/src/components/Footer.tsx": "Footer component with brand/logo column crediting Victor Mendivil, navigation links, social media icons, a dynamic copyright year, and a caffeine.ai attribution link.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section featuring the animated xkalvr flower logo, large gold display heading, founder tagline for Victor Mendivil, CTA buttons, and decorative background rings and color orbs.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with scroll-aware background, logo/brand display, desktop nav links, and a responsive mobile hamburger menu.",
+  "frontend/src/components/ServicesSection.tsx": "Renders a grid of six music-service cards (production, mixing, distribution, etc.), each with a colored icon, title, and description using petal accent colors.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (authenticated or anonymous) via React Query, invalidating dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and provider, exposing login/clear functions, identity state, and login status using DFINITY's AuthClient.",
+  "frontend/src/index.css": "Global stylesheet importing Google Fonts and Tailwind layers, defining dark-music-themed CSS custom properties (gold, petal accent colors) and utility classes for glows, gradients, and card effects.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with React Query's QueryClientProvider and the InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with custom fonts (Bebas Neue, Space Grotesk), oklch-based color tokens (gold, petal variants), box shadows, and accordion keyframe animations.",
+  "project_state.json": "Tracks the project state for the 'xkalvr music' landing page, including existing features (hero section, dark neon theme, logo rendering), pending feature requests, image requirements, and architectural metadata at schema version 1.0.0."
+}
